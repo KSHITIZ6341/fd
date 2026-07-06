@@ -257,7 +257,7 @@ pub struct Opts {
     #[arg(
         long,
         short = 'p',
-        help = "Search full abs. path (default: filename only)",
+        help = "Search full absolute path (default: last path component)",
         long_help,
         verbatim_doc_comment
     )]
